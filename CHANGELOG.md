@@ -12,6 +12,7 @@ Semua perubahan penting pada proyek belajar-sql dicatat di file ini. Format meng
 
 ### Fixed
 - Situs ini ternyata sudah live di `belajar-sql.disinauni.my.id` sejak awal, tapi URL-nya tidak pernah tercatat di `package.json` (`homepage`) maupun README (section Deployment sebelumnya berupa panduan cara deploy, bukan pernyataan sudah live) — ketahuan saat pengecekan HTTP langsung ke domainnya, sudah didokumentasikan.
+- Judul tab beranda versi Indonesia tergandakan ("Belajar SQL | Belajar SQL") karena layout selalu menambahkan nama situs di belakang judul halaman, padahal judul beranda sudah berupa nama situs itu sendiri. Nama situs sekarang hanya ditambahkan bila belum ada di judul.
 
 ### Added
 - **Kurikulum lengkap Unit 2-6** (33 lesson baru × ID/EN = 66 file MDX), melengkapi roadmap yang sebelumnya kosong:

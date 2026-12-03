@@ -9,7 +9,9 @@ interface Props {
 }
 const { title, description, lang, ogImage } = Astro.props
 const siteUrl = import.meta.env.PUBLIC_SITE_URL || 'https://belajar-sql.disinauni.my.id'
-const fullTitle = `${title} | Belajar SQL`
+// Beranda ID berjudul persis nama situs; jangan digandakan jadi "X | X".
+const SITE_NAME = 'Belajar SQL'
+const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
 const desc = description || (lang === 'id'
   ? 'Website pembelajaran SQL untuk siswa SMP dan SMA Indonesia.'
   : 'SQL learning platform for Indonesian students.')
