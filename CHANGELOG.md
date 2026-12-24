@@ -10,6 +10,7 @@ Semua perubahan penting pada proyek belajar-sql dicatat di file ini. Format meng
 - README diseragamkan strukturnya dengan keluarga situs belajar-* lainnya: badge Tests/E2E ditambahkan (83 unit test + 18 e2e test, dari hasil run aktual), paragraf keanggotaan [ekosistem disinauni](https://disinauni.my.id).
 - README: [Belajar Matematika](https://github.com/disinauni/belajar-matematika) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
 - README: [Belajar Fisika](https://github.com/disinauni/belajar-fisika) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
+- README: [Belajar Logika](https://github.com/disinauni/belajar-logika) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
 
 ### Fixed
 - Situs ini ternyata sudah live di `belajar-sql.disinauni.my.id` sejak awal, tapi URL-nya tidak pernah tercatat di `package.json` (`homepage`) maupun README (section Deployment sebelumnya berupa panduan cara deploy, bukan pernyataan sudah live) — ketahuan saat pengecekan HTTP langsung ke domainnya, sudah didokumentasikan.
