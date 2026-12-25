@@ -32,7 +32,7 @@
 
 Project ini adalah adaptasi dari [**Belajar Python**](https://github.com/disinauni/belajar-python) — arsitektur, struktur konten, dan pendekatan pembelajarannya sama, hanya materinya diganti dari Python ke SQL, dan engine eksekusi kode diganti total dari Judge0 (server proxy) menjadi **sql.js** (SQLite via WebAssembly, 100% client-side).
 
-Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), Belajar Python, [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), [Belajar Fisika](https://github.com/disinauni/belajar-fisika), dan [Belajar Logika](https://github.com/disinauni/belajar-logika).
+Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), Belajar Python, [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), [Belajar Fisika](https://github.com/disinauni/belajar-fisika), [Belajar Logika](https://github.com/disinauni/belajar-logika), dan [Belajar Algoritma](https://github.com/disinauni/belajar-algoritma).
 
 ---
 
